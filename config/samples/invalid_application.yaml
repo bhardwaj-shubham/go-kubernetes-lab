@@ -1,0 +1,8 @@
+apiVersion: platform.example.com/v1alpha1
+kind: Application
+metadata:
+  name: invalid-payments
+  namespace: default
+spec:
+  replicas: "three"
+  image: payments:v1

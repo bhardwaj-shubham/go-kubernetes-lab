@@ -1,0 +1,7 @@
+apiVersion: platform.example.com/v1alpha1
+kind: Application
+metadata:
+  name: default-replicas
+  namespace: default
+spec:
+  image: payments:v1

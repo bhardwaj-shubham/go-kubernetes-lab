@@ -1,0 +1,19 @@
+# Binaries
+*.exe
+*.out
+*.test
+/bin/
+/dist/
+
+# IDE/editor
+.idea/
+.vscode/
+
+# Local environment
+.env
+.env.*
+!.env.example
+
+# OS files
+.DS_Store
+Thumbs.db

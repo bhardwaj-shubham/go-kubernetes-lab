@@ -1,0 +1,11 @@
+apiVersion: platform.example.com/v1alpha1
+kind: Application
+metadata:
+  name: payments
+  namespace: default
+spec:
+  replicas: 3
+  image: payments:v1
+  resources:
+    cpu: "500m"
+    memory: "256Mi"
